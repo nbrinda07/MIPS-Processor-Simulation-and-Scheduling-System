@@ -1,0 +1,9 @@
+loadi t0, 1
+loadi t1, 2
+loadi t2, 8
+loadi t3, 0
+mul t0, t0, t1
+addi t1, t1, 1
+blt t1, t2, -3
+bne t3, t3, -5
+store t0, 300

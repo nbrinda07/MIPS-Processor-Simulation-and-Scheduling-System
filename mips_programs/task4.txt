@@ -1,0 +1,15 @@
+loadi t0, 56
+loadi t1, 98
+loadi t2, 0
+loadi t3, 0
+loadi t4, 1
+loadi t5, 0
+loadi t6, 0
+
+beq t0, t1, 12
+blt t0, t1, 3
+sub t0, t0, t1
+bne t2, t2, -5
+sub t1, t1, t0
+bne t2, t2, -8
+store t0, 300

@@ -1,0 +1,28 @@
+loadi t0, 100
+loadi t1, 104
+loadi t2, 108
+loadi t3, 112
+loadi t4, 200
+loadi t5, 204
+loadi t6, 208
+loadi t7, 212
+
+mul t0, t0, t4
+mul t1, t1, t6
+add t2, t0, t1
+store t2, 300
+
+mul t0, t0, t5
+mul t1, t1, t7
+add t2, t0, t1
+store t2, 304
+
+mul t0, t2, t4
+mul t1, t3, t6
+add t2, t0, t1
+store t2, 308
+
+mul t0, t2, t5
+mul t1, t3, t7
+add t2, t0, t1
+store t2, 312

@@ -1,0 +1,9 @@
+loadi t0, 0        
+loadi t1, 1        
+loadi t3, 2        
+loadi t4, 7        
+add t2, t0, t1     
+load t0, t1         
+load t1, t2         
+addi t3, t3, 1      
+blt t3, t4, -4
